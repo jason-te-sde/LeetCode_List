@@ -52,6 +52,7 @@
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/jason-te-sde/LeetCode_List/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jason-te-sde/LeetCode_List/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/jason-te-sde/LeetCode_List/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/jason-te-sde/LeetCode_List/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Sliding Window
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/jason-te-sde/LeetCode_List/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jason-te-sde/LeetCode_List/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2090-k-radius-subarray-averages](https://github.com/jason-te-sde/LeetCode_List/tree/master/2090-k-radius-subarray-averages) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/jason-te-sde/LeetCode_List/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3634-minimum-removals-to-balance-array](https://github.com/jason-te-sde/LeetCode_List/tree/master/3634-minimum-removals-to-balance-array) |
 ## Array
 |  |
