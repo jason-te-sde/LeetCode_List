@@ -21,6 +21,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/jason-te-sde/LeetCode_List/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/jason-te-sde/LeetCode_List/tree/master/0567-permutation-in-string) |
 | [2336-smallest-number-in-infinite-set](https://github.com/jason-te-sde/LeetCode_List/tree/master/2336-smallest-number-in-infinite-set) |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/jason-te-sde/LeetCode_List/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 ## String
 |  |
 | ------- |
@@ -68,6 +69,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jason-te-sde/LeetCode_List/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2090-k-radius-subarray-averages](https://github.com/jason-te-sde/LeetCode_List/tree/master/2090-k-radius-subarray-averages) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/jason-te-sde/LeetCode_List/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/jason-te-sde/LeetCode_List/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 | [3634-minimum-removals-to-balance-array](https://github.com/jason-te-sde/LeetCode_List/tree/master/3634-minimum-removals-to-balance-array) |
 ## Array
 |  |
@@ -124,6 +126,7 @@
 | [1929-concatenation-of-array](https://github.com/jason-te-sde/LeetCode_List/tree/master/1929-concatenation-of-array) |
 | [2090-k-radius-subarray-averages](https://github.com/jason-te-sde/LeetCode_List/tree/master/2090-k-radius-subarray-averages) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/jason-te-sde/LeetCode_List/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2841-maximum-sum-of-almost-unique-subarray](https://github.com/jason-te-sde/LeetCode_List/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 | [3634-minimum-removals-to-balance-array](https://github.com/jason-te-sde/LeetCode_List/tree/master/3634-minimum-removals-to-balance-array) |
 ## Dynamic Programming
 |  |
