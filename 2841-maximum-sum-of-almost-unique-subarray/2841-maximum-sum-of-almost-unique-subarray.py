@@ -5,10 +5,10 @@ class Solution:
         cur = 0
         cnt = Counter()
 
-        for right, num in enumerate(nums):
+        for right, put in enumerate(nums):
             # 1. in
-            cur += num
-            cnt[num] += 1
+            cur += put
+            cnt[put] += 1
             left = right - k + 1
             if left < 0:
                 continue
@@ -18,10 +18,11 @@ class Solution:
                 res = max(res, cur)
             
             # 3. out
-            cur -= nums[left]
-            cnt[nums[left]] -= 1
-            if cnt[nums[left]] == 0:
-                del cnt[nums[left]]
+            out = nums[left]
+            cur -= out
+            cnt[out] -= 1
+            if cnt[out] == 0:
+                del cnt[out]
         
         return res
 
