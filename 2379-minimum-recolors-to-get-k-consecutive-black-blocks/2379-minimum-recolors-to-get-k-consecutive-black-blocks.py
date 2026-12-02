@@ -6,7 +6,7 @@ class Solution:
 
         for right, block in enumerate(blocks):
             # 1. in
-            if blocks[right] is white:
+            if block is white:
                 cur += 1
             
             left = right - k + 1
